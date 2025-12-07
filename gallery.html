@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery – Web Development Tasks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <nav class="nav">
+        <div class="logo">Web Dev Tasks</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="gallery.html" class="active">Gallery</a></li>
+            <li><a href="tasks.html">Tasks</a></li>
+            <li><a href="api.html">API</a></li>
+        </ul>
+        <button id="theme-toggle" class="btn-secondary">Dark Mode</button>
+    </nav>
+</header>
+
+<main class="container">
+    <section class="card fade-in">
+        <h1>Image Carousel</h1>
+        <div class="carousel">
+            <img id="carousel-image" src="" alt="Carousel image">
+            <p id="carousel-caption"></p>
+            <div class="carousel-controls">
+                <button class="btn-secondary" id="prev-image">Previous</button>
+                <button class="btn-secondary" id="next-image">Next</button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
